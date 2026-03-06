@@ -1,4 +1,4 @@
-# 🐾 Web Pet Shop – Nhóm 20
+# 🐾 Web Pet Care Shop – Nhóm 20
 
 <p align="center">
   <img src="pet_shop_admin/CMS_Pet_Shop/banner.png" alt="Pet Shop Banner" width="100%"/>
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk" alt="Java"/>
 </p>
 
-Hệ thống mua bán thú cưng & dịch vụ chăm sóc thú cưng trực tuyến, bao gồm **Backend API**, **Frontend khách hàng (React)** và **Trang quản trị (CMS/Admin)**.
+Hệ thống mua sắm đồ dùng và nhận nuôi dành cho thú cưng & dịch vụ đặt lịch chăm sóc thú cưng trực tuyến, bao gồm **Backend API**, **Frontend khách hàng (React)** và **Trang quản trị (CMS/Admin)**.
 
 ---
 
