@@ -1,0 +1,77 @@
+# =============================================
+#  Root .gitignore – Web Pet Shop Monorepo
+# =============================================
+
+# ── Hệ điều hành ────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache
+.apt_generated
+
+# ── Biến môi trường & secrets (QUAN TRỌNG) ──
+.env
+.env.*
+!.env.example          # Cho phép file mẫu .env.example được commit
+*.local
+
+# ── Node.js ─────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# ── Build output (Node/Vite/React) ──────────
+dist/
+dist-ssr/
+.cache/
+.parcel-cache/
+
+# ── Java / Maven / Spring Boot ──────────────
+target/
+out/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.nar
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# ── Spring Boot – file cấu hình nhạy cảm ───
+# (chứa DB password, API keys, secrets …)
+**/src/main/resources/application.properties
+**/src/main/resources/application-*.properties
+**/src/main/resources/application.yml
+**/src/main/resources/application-*.yml
+# Nếu dùng Firebase service account
+firebase-service-account.json
+*-service-account.json
