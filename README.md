@@ -195,3 +195,17 @@ npm run dev
 
 ---
 
+## 📑 Báo cáo dự án
+
+Báo cáo đầy đủ bao gồm **phân tích yêu cầu, thiết kế cơ sở dữ liệu, thiết kế giao diện (UI/UX)** và tài liệu kỹ thuật:
+
+👉 **[Xem báo cáo dự án](https://nuceedu-my.sharepoint.com/:w:/g/personal/0292767_st_huce_edu_vn/IQCKsb5z8HdERrKWHAzTb9MKAc0to1OYedsLwigHZ-OrhBg?e=wuDuEe)**
+
+---
+
+## 👥 Nhóm phát triển
+
+Dự án được phát triển bởi **Nhóm 20**.
+
+---
+
