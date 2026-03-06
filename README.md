@@ -195,12 +195,3 @@ npm run dev
 
 ---
 
-## 👥 Nhóm phát triển
-
-Dự án được phát triển bởi **Nhóm 20**.
-
----
-
-## 📝 License
-
-Dự án được phát hành dưới giấy phép MIT. Xem file [LICENSE](pet_shop_admin/CMS_Pet_Shop/LICENSE.md) để biết thêm chi tiết.
